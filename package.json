@@ -1,7 +1,7 @@
 {
   "name": "devsonket.github.io",
   "private": true,
-  "description": "বাংলা চিটশিটের ভান্ডার",
+  "description": "\u09ac\u09be\u0982\u09b2\u09be \u099a\u09bf\u099f\u09b6\u09bf\u099f\u09c7\u09b0 \u09ad\u09be\u09a8\u09cd\u09a1\u09be\u09b0",
   "version": "2.0.0",
   "author": "Devsonket",
   "dependencies": {
@@ -40,11 +40,11 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "npm run thumbnail && gatsby build",
+    "build": "node init && npm run thumbnail && gatsby build",
     "thumbnail": "cd scripts && node thumbnail.js",
     "develop": "gatsby develop",
     "format": "prettier --write src/**/*.{js,jsx}",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "serve": "gatsby serve",
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\""
   },
