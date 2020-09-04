@@ -52,8 +52,6 @@ typings/
 *.tgz
 
 # dotenv environment variables file
-.env
-.env.*
 
 # gatsby files
 .cache/
@@ -72,3 +70,4 @@ yarn-error.log
 # Thumbnails
 static/static/thumbnail/*.jpg
 !static/static/thumbnail/thumbnail.jpg
+config.bat
